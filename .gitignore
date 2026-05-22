@@ -1,0 +1,50 @@
+# Build output
+*.o
+*.obj
+*.lst
+*.hex
+*.bin
+*.axf
+*.elf
+*.out
+*.dep
+*.crf
+*.d
+*.o.d
+*.a
+*.la
+*.lai
+*.so
+*.so.*
+*.dylib
+Debug/
+Release/
+Listings/
+Objects/
+MDK-ARM/*/Listings/
+MDK-ARM/*/Objects/
+MDK-ARM/DebugConfig/
+
+# IDE
+.vscode/
+.idea/
+.settings/
+.project
+*.scvd
+
+# Claude
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Large reference materials
+野火【STM32F103开发板-指南者】资料/
+
+# Misc
+*.tmp
+*.bak
+*.swp
+*~

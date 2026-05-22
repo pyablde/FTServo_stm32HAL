@@ -1,0 +1,149 @@
+T30A8 000:163.442   SEGGER J-Link V7.22b Log File
+T30A8 000:163.593   DLL Compiled: Jun 17 2021 17:22:49
+T30A8 000:163.604   Logging started @ 2026-05-21 07:59
+T30A8 000:163.614 - 163.619ms
+T30A8 000:163.632 JLINK_SetWarnOutHandler(...)
+T30A8 000:163.644 - 0.017ms
+T30A8 000:163.656 JLINK_OpenEx(...)
+T30A8 000:205.735   TELNET listener socket opened on port 19021
+T30A8 000:206.154   WEBSRV Starting webserver
+T30A8 000:206.416   WEBSRV Webserver running on local port 19080
+T30A8 000:206.439 - 42.788ms returns "O.K."
+T30A8 000:206.473 JLINK_GetEmuCaps()
+T30A8 000:206.485 - 0.016ms returns 0x98E61B83
+T30A8 000:206.501 JLINK_TIF_GetAvailable(...)
+T30A8 000:206.512 - 0.015ms
+T30A8 000:206.525 JLINK_SetErrorOutHandler(...)
+T30A8 000:206.535 - 0.014ms
+T30A8 000:206.566 JLINK_ExecCommand("ProjectFile = "F:\working\FTServo_stm32\FTServo_stm32HAL-main\MDK-ARM\JLinkSettings.ini"", ...). 
+T30A8 000:217.395 - 10.846ms returns 0x00
+T30A8 000:217.432 JLINK_ExecCommand("Device = STM32F103VE", ...). 
+T30A8 000:217.726   Device "STM32F103VE" selected.
+T30A8 000:218.275 - 0.841ms returns 0x00
+T30A8 000:218.301 JLINK_GetHardwareVersion()
+T30A8 000:220.363 - 2.078ms returns 20000
+T30A8 000:220.389 JLINK_GetDLLVersion()
+T30A8 000:220.399 - 0.014ms returns 72202
+T30A8 000:220.410 JLINK_GetOEMString(...)
+T30A8 000:220.422 JLINK_GetFirmwareString(...)
+T30A8 000:220.433 - 0.016ms
+T30A8 000:220.448 JLINK_GetDLLVersion()
+T30A8 000:220.457 - 0.014ms returns 72202
+T30A8 000:220.468 JLINK_GetCompileDateTime()
+T30A8 000:220.477 - 0.014ms
+T30A8 000:220.490 JLINK_GetFirmwareString(...)
+T30A8 000:220.499 - 0.014ms
+T30A8 000:220.510 JLINK_GetHardwareVersion()
+T30A8 000:220.520 - 0.014ms returns 20000
+T30A8 000:220.531 JLINK_GetSN()
+T30A8 000:220.541 - 0.014ms returns 1049835669
+T30A8 000:220.552 JLINK_GetOEMString(...)
+T30A8 001:962.182 JLINK_TIF_Select(JLINKARM_TIF_JTAG)
+T30A8 001:962.254   
+  ***** Error: 
+T30A8 001:962.272   Debugger tries to select target interface JTAG.
+This interface is not supported by the connected emulator.
+Selection will be ignored by the DLL.
+T30A8 001:962.287 - 0.110ms returns 0x01
+T30A8 001:962.305 JLINK_HasError()
+T30A8 001:962.331 JLINK_SetSpeed(5000)
+T30A8 001:962.349 - 0.023ms
+T30A8 001:962.663 JLINK_HasError()
+T30A8 001:962.689 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T30A8 001:962.701 - 0.016ms returns JLINKARM_RESET_TYPE_NORMAL
+T30A8 001:962.712 JLINK_Reset()
+T30A8 001:972.409   InitTarget() start
+T30A8 001:972.459    J-Link Script File: Executing InitTarget()
+T30A8 002:022.404   InitTarget() end
+T30A8 002:032.407   Found SW-DP with ID 0x1BA01477
+T30A8 002:038.404   Old FW that does not support reading DPIDR via DAP jobs
+T30A8 002:040.402   DPv0 detected
+T30A8 002:040.448   Scanning AP map to find all available APs
+T30A8 002:044.401   AP[1]: Stopped AP scan as end of AP map has been reached
+T30A8 002:044.435   AP[0]: AHB-AP (IDR: 0x14770011)
+T30A8 002:044.454   Iterating through AP map to find AHB-AP to use
+T30A8 002:048.406   AP[0]: Core found
+T30A8 002:048.430   AP[0]: AHB-AP ROM base: 0xE00FF000
+T30A8 002:050.411   CPUID register: 0x411FC231. Implementer code: 0x41 (ARM)
+T30A8 002:050.441   Found Cortex-M3 r1p1, Little endian.
+T30A8 002:152.558   -- Max. mem block: 0xFFFFFEFA
+T30A8 002:152.618    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:162.409    -- CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T30A8 002:176.425    -- CPU_ReadMem(4 bytes @ 0xE0002000)
+T30A8 002:186.411   FPUnit: 6 code (BP) slots and 2 literal slots
+T30A8 002:186.457    -- CPU_ReadMem(4 bytes @ 0xE000EDFC)
+T30A8 002:196.408    -- CPU_ReadMem(4 bytes @ 0xE0001000)
+T30A8 002:206.407    -- CPU_WriteMem(4 bytes @ 0xE0001000)
+T30A8 002:220.409    -- CPU_ReadMem(4 bytes @ 0xE000ED88)
+T30A8 002:230.405    -- CPU_WriteMem(4 bytes @ 0xE000ED88)
+T30A8 002:244.409    -- CPU_ReadMem(4 bytes @ 0xE000ED88)
+T30A8 002:254.404    -- CPU_WriteMem(4 bytes @ 0xE000ED88)
+T30A8 002:268.410   CoreSight components:
+T30A8 002:268.445   ROMTbl[0] @ E00FF000
+T30A8 002:268.464    -- CPU_ReadMem(64 bytes @ 0xE00FF000)
+T30A8 002:280.402    -- CPU_ReadMem(32 bytes @ 0xE000EFE0)
+T30A8 002:290.416   ROMTbl[0][0]: E000E000, CID: B105E00D, PID: 001BB000 SCS
+T30A8 002:290.468    -- CPU_ReadMem(32 bytes @ 0xE0001FE0)
+T30A8 002:300.408   ROMTbl[0][1]: E0001000, CID: B105E00D, PID: 001BB002 DWT
+T30A8 002:300.443    -- CPU_ReadMem(32 bytes @ 0xE0002FE0)
+T30A8 002:310.409   ROMTbl[0][2]: E0002000, CID: B105E00D, PID: 000BB003 FPB
+T30A8 002:310.447    -- CPU_ReadMem(32 bytes @ 0xE0000FE0)
+T30A8 002:320.414   ROMTbl[0][3]: E0000000, CID: B105E00D, PID: 001BB001 ITM
+T30A8 002:320.452    -- CPU_ReadMem(32 bytes @ 0xE0040FE0)
+T30A8 002:330.429   ROMTbl[0][4]: E0040000, CID: B105900D, PID: 001BB923 TPIU-Lite
+T30A8 002:330.472    -- CPU_ReadMem(32 bytes @ 0xE0041FE0)
+T30A8 002:340.408   ROMTbl[0][5]: E0041000, CID: B105900D, PID: 101BB924 ETM-M3
+T30A8 002:340.553   CPU is running
+T30A8 002:340.577    -- CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T30A8 002:354.408   CPU is running
+T30A8 002:354.444    -- CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T30A8 002:368.422   Reset: Halt core after reset via DEMCR.VC_CORERESET.
+T30A8 002:370.415   Reset: Reset device via AIRCR.SYSRESETREQ.
+T30A8 002:370.451   CPU is running
+T30A8 002:370.473    -- CPU_WriteMem(4 bytes @ 0xE000ED0C)
+T30A8 002:440.779    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:450.413    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:460.413    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:470.409    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:480.409    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:490.417    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:500.411    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:510.420    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:520.413    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:530.416    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:540.416    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:550.412    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:560.413    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:570.417    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:580.412    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:590.415    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:600.417    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:610.418    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:620.414    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:630.417    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:640.431    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:650.416    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:660.418    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:670.418    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:680.416    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:690.417    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:700.423   Reset: CPU may have not been reset (DHCSR.S_RESET_ST never gets set).
+T30A8 002:700.451   Reset: Using fallback: Reset pin.
+T30A8 002:700.470   CPU is running
+T30A8 002:700.488    -- CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T30A8 002:714.421   CPU is running
+T30A8 002:714.462    -- CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T30A8 002:728.416   Reset: Halt core after reset via DEMCR.VC_CORERESET.
+T30A8 002:728.450   Reset: Reset device via reset pin
+T30A8 002:898.439    -- CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T30A8 002:917.695    -- CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T30A8 002:927.429    -- CPU_WriteMem(4 bytes @ 0xE0002000)
+T30A8 002:941.423    -- CPU_ReadMem(4 bytes @ 0xE000EDFC)
+T30A8 002:951.613    -- CPU_ReadMem(4 bytes @ 0xE0001000)
+T30A8 002:961.435 - 998.751ms
+T30A8 002:961.491 JLINK_GetId()
+T30A8 002:963.420 - 1.937ms returns 0x1BA01477
+T30A8 002:967.848 JLINK_GetFirmwareString(...)
+T30A8 002:967.878 - 0.034ms
+T30A8 005:526.535 JLINK_Close()
+T30A8 005:531.518    -- CPU_ReadMem(4 bytes @ 0xE0001000)
